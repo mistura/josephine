@@ -1,0 +1,29 @@
+{
+  "name": "josephinesplace",
+  "version": "1.0.0",
+  "description": "Generating node app for the jospehine's place pages",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "start-dev": "nodemon app.js",
+    "start-server": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EMMANUEL-07/JosephinesPlace.git"
+  },
+  "author": "Mistura et Nuel",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EMMANUEL-07/JosephinesPlace/issues"
+  },
+  "homepage": "https://github.com/EMMANUEL-07/JosephinesPlace#readme",
+  "dependencies": {
+    "body-parser": "^1.19.0",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "nodemailer": "^6.6.3",
+    "nodemailer-sendgrid-transport": "^0.2.0"
+  }
+}
